@@ -25,7 +25,7 @@ To build the route you must send the intent with following parameters:
 
 **Optional**
 
-**in:lat_from:float** - longitude of the start point<br>
+**in:lat_from:float** - latitude of the start point<br>
 **in:lon_from:float** - longitude of the start point<br>  
 
 **Note:** if the start point coordinates are not provided the current location will be considered as the start point.
