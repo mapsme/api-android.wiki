@@ -21,13 +21,13 @@ To build the route you must send the intent with following parameters:
 
 **action** - **com.mapswithme.maps.pro.action.BUILD_ROUTE**<br>
 **in:lat_to:float** - latitude of the end point<br>
-**in:lon_to:float** - longtitude of the end point<br>
-**in:router:String** - a route type. Supported types: **"vehicle", "pedestrian", "bicycle", "taxi"**.
+**in:lon_to:float** - longtitude of the end point
 
 **Optional**
 
 **in:lat_from:float** - latitude of the start point<br>
-**in:lon_from:float** - longitude of the start point<br>  
+**in:lon_from:float** - longitude of the start point<br>
+**in:router:String** - a route type. Supported types: **"vehicle", "pedestrian", "bicycle", "taxi"**. 
 
 **Note:** if the start point coordinates are not provided the current location will be considered as the start point.
 
