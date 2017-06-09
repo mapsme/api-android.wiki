@@ -22,6 +22,7 @@ To build the route you must send the intent with following parameters:
 **action** - **com.mapswithme.maps.pro.action.BUILD_ROUTE**<br>
 **in:lat_to:float** - latitude of the end point<br>
 **in:lon_to:float** - longtitude of the end point<br>
+**in:router:String** - a route type. Supported types: **"vehicle", "pedestrian", "bicycle", "taxi"**.
 
 **Optional**
 
@@ -49,6 +50,7 @@ To build the route you must send the intent with following parameters:
       intent.putExtra("lon_from", 37.532754);
       intent.putExtra("lat_to", 55.760158);
       intent.putExtra("lon_to", 37.618756);
+      intent.putExtra("router", "vehicle");
     }
     // Launch MapsMe.
     startActivity(intent);
