@@ -27,6 +27,8 @@ To build the route you must send the intent with following parameters:
 
 **in:lat_from:float** - latitude of the start point<br>
 **in:lon_from:float** - longitude of the start point<br>
+**in:saddr:String** - name of the start point<br>
+**in:daddr:String** - name of the end point<br>
 **in:router:String** - a route type. Supported types: **"vehicle", "pedestrian", "bicycle", "taxi"**. 
 
 **Note:** if the start point coordinates are not provided the current location will be considered as the start point.
@@ -48,8 +50,10 @@ To build the route you must send the intent with following parameters:
     {
       intent.putExtra("lat_from", 55.800800);
       intent.putExtra("lon_from", 37.532754);
+      intent.putExtra("saddr", "Start point");
       intent.putExtra("lat_to", 55.760158);
       intent.putExtra("lon_to", 37.618756);
+      intent.putExtra("daddr", "End point");
       intent.putExtra("router", "bicycle");
     }
     // Launch MapsMe.
