@@ -54,7 +54,7 @@ To build the route you must send the intent with following parameters:
       intent.putExtra("lat_to", 55.760158);
       intent.putExtra("lon_to", 37.618756);
       intent.putExtra("daddr", "End point");
-      intent.putExtra("router", "bicycle");
+      intent.putExtra("router", "vehicle");
     }
     // Launch MapsMe.
     startActivity(intent);
