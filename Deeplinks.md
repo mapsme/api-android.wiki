@@ -9,9 +9,12 @@
 **cll**=34.233456,51.345672: viewport center as latitude (double) comma longitude (double)<br>
 **map:** requests search on the map, otherwise - list search results
 
-**Examples:**
+**Examples:**<br>
 Search food category POI on the map with a specific viewport center and English US locale:<br>
 https://dlink.maps.me/search?query=food&locale=en_US&cll=34.233456,51.345672&map
+
+**Important note:**
+The coordinates are ignored in a while. And search takes place around the current location only.
 
 ## Route
 **https://dlink.maps.me/route**
