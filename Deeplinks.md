@@ -1,8 +1,8 @@
 ## Search
 **https://dlink.maps.me/search**
 
-**Params:**
-query=food: search query (string)
+**Params:**<br>
+**query**=food: search query (string)
 
 **Optional params:**<br>
 **locale**=en_US: locale (string)<br>
