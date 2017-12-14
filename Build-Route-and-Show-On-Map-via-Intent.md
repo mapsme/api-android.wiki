@@ -29,7 +29,7 @@ To build the route you must send the intent with following parameters:
 **in:lon_from:float** - longitude of the start point<br>
 **in:saddr:String** - name of the start point<br>
 **in:daddr:String** - name of the end point<br>
-**in:router:String** - a route type. Supported types: **"vehicle", "pedestrian", "bicycle", "taxi"**. 
+**in:router:String** - a route type. Supported types: **"vehicle", "pedestrian", "bicycle", "taxi", "transit"**. 
 
 **Note:** if the start point coordinates are not provided the current location will be considered as the start point.
 
