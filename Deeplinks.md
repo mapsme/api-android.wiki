@@ -1,3 +1,30 @@
+## Map
+
+iOS, ANDROID-implicit-intent: **mapsme://map?**
+
+All: **https://dlink.maps.me/map?**
+
+**Params:**<br>
+
+**v** - API version, currently 1
+
+**ll** - pin latitude and longitude, comma-separated
+
+**n** - pin title
+
+**id** - any string you want to receive back in your app, OR alternatively, any valid URL which will be opened on More Infobutton click<br>
+
+**backurl** - usually, your unique app scheme to open back your app<br>
+
+**appname** - string to display in navigation bar on top of the map in MAPS.ME<br>
+
+**balloonAction** - pass openUrlOnBalloonClick as a parameter, if you want to open pin url on balloon click(Usually pin url opens when "Show more info" button is pressed). (Available in 2.4.5)<br>
+
+**Examples**
+
+https://dlink.maps.me/map?v=1&ll=54.32123,12.34562&n=Point%20Name&id=AnyStringOrEncodedUrl&backurl=UrlToCallOnBackButton&appname=TitleToDisplayInNavBar
+
+
 ## Search
 **https://dlink.maps.me/search**
 
